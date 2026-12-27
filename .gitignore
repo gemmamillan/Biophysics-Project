@@ -1,0 +1,23 @@
+# course material: each person clones it separately
+BioPhysics/
+
+# temporary files from the notebook and GROMACS
+tmpPDB/
+sandbox_*/
+2vgb_corrected.pdb
+p2g*.itp
+posre*.itp
+*.top.zip
+\#*\#
+
+# NACCESS outputs
+*.asa
+*.rsa
+*.log
+
+# python / jupyter
+__pycache__/
+.ipynb_checkpoints/
+
+# OS
+.DS_Store

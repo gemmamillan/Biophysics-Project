@@ -1,0 +1,115 @@
+== cutoff 3.5
+=== Interface A-B (cutoff 3.5 A) ===
+Chain A: 20 residues
+Chain B: 21 residues
+=== Interface A-C (cutoff 3.5 A) ===
+Chain A: 36 residues
+Chain C: 38 residues
+=== Interface B-D (cutoff 3.5 A) ===
+Chain B: 37 residues
+Chain D: 36 residues
+=== Interface C-D (cutoff 3.5 A) ===
+Chain C: 24 residues
+Chain D: 23 residues
+== cutoff 4.0
+=== Interface A-B (cutoff 4.0 A) ===
+Chain A: 27 residues
+Chain B: 28 residues
+=== Interface A-C (cutoff 4.0 A) ===
+Chain A: 57 residues
+Chain C: 56 residues
+=== Interface B-D (cutoff 4.0 A) ===
+Chain B: 51 residues
+Chain D: 55 residues
+=== Interface C-D (cutoff 4.0 A) ===
+Chain C: 30 residues
+Chain D: 30 residues
+== cutoff 4.5
+=== Interface A-B (cutoff 4.5 A) ===
+Chain A: 30 residues
+Chain B: 34 residues
+=== Interface A-C (cutoff 4.5 A) ===
+Chain A: 66 residues
+Chain C: 62 residues
+=== Interface B-D (cutoff 4.5 A) ===
+Chain B: 63 residues
+Chain D: 61 residues
+=== Interface C-D (cutoff 4.5 A) ===
+Chain C: 33 residues
+Chain D: 33 residues
+== cutoff 5.0
+=== Interface A-B (cutoff 5.0 A) ===
+Chain A: 36 residues
+Chain B: 36 residues
+=== Interface A-C (cutoff 5.0 A) ===
+Chain A: 73 residues
+Chain C: 72 residues
+=== Interface A-D (cutoff 5.0 A) ===
+Chain A: 1 residues
+Chain D: 1 residues
+=== Interface B-C (cutoff 5.0 A) ===
+Chain B: 1 residues
+Chain C: 1 residues
+=== Interface B-D (cutoff 5.0 A) ===
+Chain B: 72 residues
+Chain D: 69 residues
+=== Interface C-D (cutoff 5.0 A) ===
+Chain C: 35 residues
+Chain D: 35 residues
+== cutoff 6.0
+=== Interface A-B (cutoff 6.0 A) ===
+Chain A: 44 residues
+Chain B: 43 residues
+=== Interface A-C (cutoff 6.0 A) ===
+Chain A: 84 residues
+Chain C: 87 residues
+=== Interface A-D (cutoff 6.0 A) ===
+Chain A: 1 residues
+Chain D: 1 residues
+=== Interface B-C (cutoff 6.0 A) ===
+Chain B: 1 residues
+Chain C: 1 residues
+=== Interface B-D (cutoff 6.0 A) ===
+Chain B: 86 residues
+Chain D: 85 residues
+=== Interface C-D (cutoff 6.0 A) ===
+Chain C: 44 residues
+Chain D: 44 residues
+== cutoff 7.0
+=== Interface A-B (cutoff 7.0 A) ===
+Chain A: 56 residues
+Chain B: 58 residues
+=== Interface A-C (cutoff 7.0 A) ===
+Chain A: 110 residues
+Chain C: 107 residues
+=== Interface A-D (cutoff 7.0 A) ===
+Chain A: 3 residues
+Chain D: 3 residues
+=== Interface B-C (cutoff 7.0 A) ===
+Chain B: 4 residues
+Chain C: 5 residues
+=== Interface B-D (cutoff 7.0 A) ===
+Chain B: 109 residues
+Chain D: 108 residues
+=== Interface C-D (cutoff 7.0 A) ===
+Chain C: 60 residues
+Chain D: 56 residues
+== cutoff 8.0
+=== Interface A-B (cutoff 8.0 A) ===
+Chain A: 65 residues
+Chain B: 66 residues
+=== Interface A-C (cutoff 8.0 A) ===
+Chain A: 128 residues
+Chain C: 127 residues
+=== Interface A-D (cutoff 8.0 A) ===
+Chain A: 6 residues
+Chain D: 6 residues
+=== Interface B-C (cutoff 8.0 A) ===
+Chain B: 5 residues
+Chain C: 6 residues
+=== Interface B-D (cutoff 8.0 A) ===
+Chain B: 122 residues
+Chain D: 122 residues
+=== Interface C-D (cutoff 8.0 A) ===
+Chain C: 67 residues
+Chain D: 67 residues
