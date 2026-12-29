@@ -1,0 +1,15 @@
+FoldX 5.1 (2011)
+by the FoldX Consortium 
+Jesper Borg, Frederic Rousseau, Joost Schymkowitz,
+Luis Serrano and Francois Stricher
+------------------------------------------------------
+
+PDB file analysed: batch
+Output type: AnalyseComplex
+Pdb	Group1	Group2	IntraclashesGroup1	IntraclashesGroup2	Interaction Energy	StabilityGroup1	StabilityGroup2
+./2vgb_repaired.pdb	A	B	47.9101	53.5502	-40.6347	18.6868	23.5707
+./2vgb_repaired.pdb	A	C	47.9101	53.5851	-71.5798	18.6868	7.89192
+./2vgb_repaired.pdb	A	D	47.9101	61.0148	1.14539	18.6868	15.7553
+./2vgb_repaired.pdb	B	C	53.5502	53.5851	1.22166	23.5707	7.89192
+./2vgb_repaired.pdb	B	D	53.5502	61.0148	-79.8657	23.5707	15.7553
+./2vgb_repaired.pdb	C	D	53.5851	61.0148	-38.4038	7.89192	15.7553
