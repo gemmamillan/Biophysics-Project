@@ -11,7 +11,7 @@ from pdbfixer import PDBFixer
 from openmm import app, unit, VerletIntegrator, Platform, NonbondedForce
 
 CUTOFFS = [4, 5, 6, 8, 10, 12, 15]
-MAIN_CUTOFF = 8.0          #Step 1 value
+MAIN_CUTOFF = 8.0         
 
 #Eisenberg-McLachlan solvation parameters, kcal/mol/A^2
 SIGMA = {"C": 0.016, "S": 0.021, "N": -0.006, "O": -0.006, "N+": -0.050, "O-": -0.024}
