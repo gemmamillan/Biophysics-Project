@@ -1,5 +1,5 @@
 """Chain-chain interaction energy (Step 2).
-Usage: python interaction_energy.py 2vgb_repaired.pdb
+Usage from Biophysics-Project folder: python scripts/interaction_energy2.py data/2vgb_repaired.pdb
 Install: pip install openmm pdbfixer numpy scipy pandas matplotlib
 """
 import sys, itertools
@@ -11,8 +11,9 @@ from pdbfixer import PDBFixer
 from openmm import app, unit, VerletIntegrator, Platform, NonbondedForce
 
 CUTOFFS = [4, 5, 6, 8, 10, 12, 15]
-MAIN_CUTOFF = 8.0          # use your Step 1 value
-# Eisenberg-McLachlan solvation parameters, kcal/mol/A^2
+MAIN_CUTOFF = 8.0          #Step 1 value
+
+#Eisenberg-McLachlan solvation parameters, kcal/mol/A^2
 SIGMA = {"C": 0.016, "S": 0.021, "N": -0.006, "O": -0.006, "N+": -0.050, "O-": -0.024}
 RADII = {"C": 1.9, "N": 1.7, "O": 1.4, "S": 1.8, "SE": 1.9}
 HYDROPHOBIC = {"ALA","VAL","LEU","ILE","MET","PHE","TRP","PRO","TYR","CYS"}
@@ -83,11 +84,11 @@ def main(path):
     sigma = df.stype.map(SIGMA).fillna(0).values
     radii = df.el.map(RADII).fillna(1.8).values
     res_names = df.res.unique()
-    rid = pd.Categorical(df.res, categories=res_names).codes
+    rid = pd.Categorical(df.res, categories=res_names).codes.astype(np.int64)    
     nres = len(res_names)
     chains = list(df.chain.unique())
 
-    iso = np.zeros(len(df))                    # ASA of each chain alone
+    iso = np.zeros(len(df))                    #ASA of each chain alone
     for c in chains:
         idx = np.where((df.chain == c) & heavy)[0]
         iso[idx] = asa(xyz[idx], radii[idx])
@@ -96,7 +97,7 @@ def main(path):
     for c1, c2 in itertools.combinations(chains, 2):
         a = np.where(df.chain == c1)[0]; b = np.where(df.chain == c2)[0]
         na, nb_ = len(np.unique(rid[a])), len(np.unique(rid[b]))
-        ra = rid[a] - rid[a].min(); rb = rid[b] - rid[b].min()
+        ra = (rid[a] - rid[a].min()).astype(np.int64); rb = (rid[b] - rid[b].min()).astype(np.int64)
         Eel = np.zeros((na, nb_)); Evdw = np.zeros((na, nb_)); Dmin = np.full((na, nb_), np.inf)
         hb = heavy.values[b]
         for s in range(0, len(a), 500):        # chunks to save memory
