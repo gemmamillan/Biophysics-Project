@@ -39,9 +39,10 @@ Ala-scan, applied to known pathogenic variants, and compared with FoldX.
    All four scans are merged then: `python scripts/merge_ala_scans.py \
         --scan A-C results/ala_scan_AC.csv --scan B-D results/ala_scan_BD.csv \
         --scan A-B results/ala_scan_AB.csv --scan C-D results/ala_scan_CD.csv \
-        --prefix results/ala_scan`
+        --prefix results/ala_scan`. Output: ala_scan_all.csv contains the alanine scans of all runs (all four interfaces). ala_scan_summary.csv for each position we averaged over interaction energy changes ddG of all 4 measurements for each interaction surface. 
    The plot: `python scripts/plot_ala_scan.py results/ala_scan_summary.csv \
            --top 20 --out images/ala_scan.png`
+   Plot is based on the summary.
 7. Variants - TODO
 8. FoldX comparison - TODO
 
